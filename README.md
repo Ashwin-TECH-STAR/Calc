@@ -25,6 +25,7 @@ Validate the HTML and CSS code.
 Publish the website in Localhost.
 
 ## PROGRAM :
+```
 index.html
 
 <!DOCTYPE html>
@@ -334,7 +335,7 @@ document.addEventListener("keydown", function(event) {
         clearDisplay();
     }
 });
-
+```
 ## OUTPUT:
 <img width="566" height="717" alt="WhatsApp Image 2026-12-07 at 10 23 29 PM" src="https://github.com/user-attachments/assets/45f9b55c-0dd1-4b12-92f7-6a14d120735e" />
 
